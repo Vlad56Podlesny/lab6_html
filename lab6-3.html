@@ -1,1 +1,50 @@
-<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ЛР6 — Реєстрація на курс</title><link rel="stylesheet" href="style.css"></head><body class="task task3"><a class="back" href="index.html">← До всіх завдань</a><h1>Завдання 3. Реєстрація на курс</h1><form class="form" action="#" method="get"><h2 class="form-title">Реєстрація на курс</h2><p class="form-intro">Заповніть форму, щоб записатися на курс «Веб-технології». Поля, позначені зірочкою, обов'язкові.</p><div class="form-fields"><div class="form-group"><label class="form-label form-label--required" for="firstname">Ім'я</label><input class="form-input" id="firstname" name="firstname" required></div><div class="form-group"><label class="form-label form-label--required" for="lastname">Прізвище</label><input class="form-input" id="lastname" name="lastname" required></div><div class="form-group"><label class="form-label form-label--required" for="email">Email</label><input class="form-input" id="email" name="email" type="email" required></div><div class="form-group"><label class="form-label" for="phone">Телефон</label><input class="form-input" id="phone" name="phone" type="tel"></div><div class="form-group"><label class="form-label form-label--required" for="password">Пароль</label><input class="form-input form-input--password" id="password" name="password" type="password" minlength="8" required></div><div class="form-group"><label class="form-label form-label--required" for="confirm">Повторіть пароль</label><input class="form-input form-input--password" id="confirm" name="confirm" type="password" minlength="8" required></div></div><div class="form-group--full"><label class="form-label" for="about">Про себе</label><textarea class="form-textarea" id="about" name="about"></textarea></div><ul class="form-hints"><li>Не менше 8 символів</li><li>Хоча б одна цифра</li><li>Хоча б одна велика літера</li><li>Паролі мають збігатися</li></ul><p class="form-rules"><input type="checkbox" id="agree" required><label for="agree"> Погоджуюсь з <a class="rules-link" href="#rules">правилами курсу</a></label></p><div class="form-buttons"><button class="btn btn-reset" type="reset">Скасувати</button><button class="btn btn-submit" type="submit">Зареєструватись</button></div></form><p class="note">Демонстраційна HTML/CSS-форма: перевірка збігу паролів та надсилання на сервер не реалізовані, оскільки JavaScript і серверна частина не передбачені.</p></body></html>
+<!doctype html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ЛР6 — Реєстрація на курс</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="task task3"><a class="back" href="index.html">← До всіх завдань</a>
+<h1>Завдання 3. Реєстрація на курс</h1>
+<form class="form" action="#" method="get"><h2 class="form-title">Реєстрація на курс</h2>
+    <p class="form-intro">Заповніть форму, щоб записатися на курс «Веб-технології». Поля, позначені зірочкою,
+        обов'язкові.</p>
+    <div class="form-fields">
+        <div class="form-group"><label class="form-label form-label--required" for="firstname">Ім'я</label><input
+                class="form-input" id="firstname" name="firstname" required></div>
+        <div class="form-group"><label class="form-label form-label--required" for="lastname">Прізвище</label><input
+                class="form-input" id="lastname" name="lastname" required></div>
+        <div class="form-group"><label class="form-label form-label--required" for="email">Email</label><input
+                class="form-input" id="email" name="email" type="email" required></div>
+        <div class="form-group"><label class="form-label" for="phone">Телефон</label><input class="form-input"
+                                                                                            id="phone" name="phone"
+                                                                                            type="tel"></div>
+        <div class="form-group"><label class="form-label form-label--required" for="password">Пароль</label><input
+                class="form-input form-input--password" id="password" name="password" type="password" minlength="8"
+                required></div>
+        <div class="form-group"><label class="form-label form-label--required" for="confirm">Повторіть
+            пароль</label><input class="form-input form-input--password" id="confirm" name="confirm" type="password"
+                                 minlength="8" required></div>
+    </div>
+    <div class="form-group--full"><label class="form-label" for="about">Про себе</label><textarea class="form-textarea"
+                                                                                                  id="about"
+                                                                                                  name="about"></textarea>
+    </div>
+    <ul class="form-hints">
+        <li>Не менше 8 символів</li>
+        <li>Хоча б одна цифра</li>
+        <li>Хоча б одна велика літера</li>
+        <li>Паролі мають збігатися</li>
+    </ul>
+    <p class="form-rules"><input type="checkbox" id="agree" required><label for="agree"> Погоджуюсь з <a
+            class="rules-link" href="#rules">правилами курсу</a></label></p>
+    <div class="form-buttons">
+        <button class="btn btn-reset" type="reset">Скасувати</button>
+        <button class="btn btn-submit" type="submit">Зареєструватись</button>
+    </div>
+</form>
+<p class="note">Демонстраційна HTML/CSS-форма: перевірка збігу паролів та надсилання на сервер не реалізовані, оскільки
+    JavaScript і серверна частина не передбачені.</p></body>
+</html>

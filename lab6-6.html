@@ -1,1 +1,71 @@
-<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ЛР6 — Попап без JavaScript</title><link rel="stylesheet" href="style.css"></head><body class="task task6"><a class="back" href="index.html">← До всіх завдань</a><h1>Завдання 6. Попап без JavaScript</h1><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"><p>Натисни «Відкрити попап», потім «More». Використовуй Tab і стрілки для прокручування.</p><section class="popup-demo"><input class="popup-toggle" type="checkbox" id="popup-open"><label class="popup-button" for="popup-open" tabindex="0">☷ Відкрити попап</label><div class="popup-panel"><h2>Додатки</h2><input class="more-toggle" type="checkbox" id="popup-more"><div class="popup-scroll" tabindex="0"><div class="popup-grid"><a class="popup-icon" href="#item0" aria-label="home"><span class="material-symbols-outlined">home</span><small>home</small></a><a class="popup-icon" href="#item1" aria-label="search"><span class="material-symbols-outlined">search</span><small>search</small></a><a class="popup-icon" href="#item2" aria-label="mail"><span class="material-symbols-outlined">mail</span><small>mail</small></a><a class="popup-icon" href="#item3" aria-label="calendar_month"><span class="material-symbols-outlined">calendar_month</span><small>calendar month</small></a><a class="popup-icon" href="#item4" aria-label="photo"><span class="material-symbols-outlined">photo</span><small>photo</small></a><a class="popup-icon" href="#item5" aria-label="settings"><span class="material-symbols-outlined">settings</span><small>settings</small></a><a class="popup-icon" href="#item6" aria-label="favorite"><span class="material-symbols-outlined">favorite</span><small>favorite</small></a><a class="popup-icon" href="#item7" aria-label="download"><span class="material-symbols-outlined">download</span><small>download</small></a><a class="popup-icon" href="#item8" aria-label="star"><span class="material-symbols-outlined">star</span><small>star</small></a><a class="popup-icon" href="#item9" aria-label="folder"><span class="material-symbols-outlined">folder</span><small>folder</small></a><a class="popup-icon" href="#item10" aria-label="person"><span class="material-symbols-outlined">person</span><small>person</small></a><a class="popup-icon" href="#item11" aria-label="help"><span class="material-symbols-outlined">help</span><small>help</small></a><a class="popup-icon" href="#item12" aria-label="language"><span class="material-symbols-outlined">language</span><small>language</small></a><a class="popup-icon" href="#item13" aria-label="notifications"><span class="material-symbols-outlined">notifications</span><small>notifications</small></a><a class="popup-icon" href="#item14" aria-label="shopping_cart"><span class="material-symbols-outlined">shopping_cart</span><small>shopping cart</small></a><a class="popup-icon" href="#item15" aria-label="map"><span class="material-symbols-outlined">map</span><small>map</small></a><a class="popup-icon" href="#item16" aria-label="schedule"><span class="material-symbols-outlined">schedule</span><small>schedule</small></a></div></div><label class="more-button" for="popup-more" tabindex="0">More · показати ще</label></div></section><p class="note">Під час закриття панель має visibility: hidden і не потрапляє у порядок Tab. Прапорці залишаються доступними для клавіатури.</p></body></html>
+<!doctype html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ЛР6 — Попап без JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="task task6"><a class="back" href="index.html">← До всіх завдань</a>
+<h1>Завдання 6. Попап без JavaScript</h1>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+<p>Натисни «Відкрити попап», потім «More». Використовуй Tab і стрілки для прокручування.</p>
+<section class="popup-demo"><input class="popup-toggle" type="checkbox" id="popup-open"><label class="popup-button"
+                                                                                               for="popup-open"
+                                                                                               tabindex="0">☷ Відкрити
+    попап</label>
+    <div class="popup-panel"><h2>Додатки</h2><input class="more-toggle" type="checkbox" id="popup-more">
+        <div class="popup-scroll" tabindex="0">
+            <div class="popup-grid"><a class="popup-icon" href="#item0" aria-label="home"><span
+                    class="material-symbols-outlined">home</span><small>home</small></a><a class="popup-icon"
+                                                                                           href="#item1"
+                                                                                           aria-label="search"><span
+                    class="material-symbols-outlined">search</span><small>search</small></a><a class="popup-icon"
+                                                                                               href="#item2"
+                                                                                               aria-label="mail"><span
+                    class="material-symbols-outlined">mail</span><small>mail</small></a><a class="popup-icon"
+                                                                                           href="#item3"
+                                                                                           aria-label="calendar_month"><span
+                    class="material-symbols-outlined">calendar_month</span><small>calendar month</small></a><a
+                    class="popup-icon" href="#item4" aria-label="photo"><span
+                    class="material-symbols-outlined">photo</span><small>photo</small></a><a class="popup-icon"
+                                                                                             href="#item5"
+                                                                                             aria-label="settings"><span
+                    class="material-symbols-outlined">settings</span><small>settings</small></a><a class="popup-icon"
+                                                                                                   href="#item6"
+                                                                                                   aria-label="favorite"><span
+                    class="material-symbols-outlined">favorite</span><small>favorite</small></a><a class="popup-icon"
+                                                                                                   href="#item7"
+                                                                                                   aria-label="download"><span
+                    class="material-symbols-outlined">download</span><small>download</small></a><a class="popup-icon"
+                                                                                                   href="#item8"
+                                                                                                   aria-label="star"><span
+                    class="material-symbols-outlined">star</span><small>star</small></a><a class="popup-icon"
+                                                                                           href="#item9"
+                                                                                           aria-label="folder"><span
+                    class="material-symbols-outlined">folder</span><small>folder</small></a><a class="popup-icon"
+                                                                                               href="#item10"
+                                                                                               aria-label="person"><span
+                    class="material-symbols-outlined">person</span><small>person</small></a><a class="popup-icon"
+                                                                                               href="#item11"
+                                                                                               aria-label="help"><span
+                    class="material-symbols-outlined">help</span><small>help</small></a><a class="popup-icon"
+                                                                                           href="#item12"
+                                                                                           aria-label="language"><span
+                    class="material-symbols-outlined">language</span><small>language</small></a><a class="popup-icon"
+                                                                                                   href="#item13"
+                                                                                                   aria-label="notifications"><span
+                    class="material-symbols-outlined">notifications</span><small>notifications</small></a><a
+                    class="popup-icon" href="#item14" aria-label="shopping_cart"><span
+                    class="material-symbols-outlined">shopping_cart</span><small>shopping cart</small></a><a
+                    class="popup-icon" href="#item15" aria-label="map"><span
+                    class="material-symbols-outlined">map</span><small>map</small></a><a class="popup-icon"
+                                                                                         href="#item16"
+                                                                                         aria-label="schedule"><span
+                    class="material-symbols-outlined">schedule</span><small>schedule</small></a></div>
+        </div>
+        <label class="more-button" for="popup-more" tabindex="0">More · показати ще</label></div>
+</section>
+<p class="note">Під час закриття панель має visibility: hidden і не потрапляє у порядок Tab. Прапорці залишаються
+    доступними для клавіатури.</p></body>
+</html>

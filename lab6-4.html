@@ -1,1 +1,54 @@
-<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ЛР6 — Горизонтальна та вертикальна навігація</title><link rel="stylesheet" href="style.css"></head><body class="task task4"><a class="back" href="index.html">← До всіх завдань</a><h1>Завдання 4. Горизонтальна та вертикальна навігація</h1><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"><nav class="topnav" aria-label="Фіксована навігація"><ul><li class="current"><a href="#home" aria-label="Головна"><span class="material-symbols-outlined">home</span></a></li><li><a href="#services" aria-label="Послуги"><span class="material-symbols-outlined">apps</span></a><ul><li><a href="#web">Веброзробка</a></li><li><a href="#design">Дизайн</a></li></ul></li><li><a href="#about" aria-label="Про нас"><span class="material-symbols-outlined">info</span></a></li><li class="right"><a href="#contact" aria-label="Контакти"><span class="material-symbols-outlined">mail</span></a></li></ul></nav><aside class="sidenav"><ul><li class="current"><a href="#home"><span class="material-symbols-outlined">home</span> Головна</a></li><li><a href="#services"><span class="material-symbols-outlined">folder</span> Послуги ▸</a><ul><li><a href="#web">Веброзробка ▸</a><ul><li><a href="#html">HTML</a></li><li><a href="#css">CSS</a></li></ul></li><li><a href="#design">Дизайн</a></li></ul></li><li><a href="#about"><span class="material-symbols-outlined">info</span> Про нас</a></li></ul></aside><main class="navcontent"><h2 id="home">Головна</h2><p>Наведи на піктограми верхнього меню або на «Послуги» ліворуч. Вертикальне меню має три рівні.</p><nav class="stickynav"><a href="#home">Головна</a><a href="#services">Послуги</a><a href="#about">Про нас</a></nav><section id="services"><h2>Послуги</h2><p>Цей розділ дозволяє перевірити поведінку липкого меню під час прокручування.</p></section><section id="about"><h2>Про нас</h2><p>Меню зверху має position: fixed, а меню всередині сторінки — position: sticky.</p></section><section id="contact"><h2>Контакти</h2></section></main></body></html>
+<!doctype html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ЛР6 — Горизонтальна та вертикальна навігація</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="task task4"><a class="back" href="index.html">← До всіх завдань</a>
+<h1>Завдання 4. Горизонтальна та вертикальна навігація</h1>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+<nav class="topnav" aria-label="Фіксована навігація">
+    <ul>
+        <li class="current"><a href="#home" aria-label="Головна"><span class="material-symbols-outlined">home</span></a>
+        </li>
+        <li><a href="#services" aria-label="Послуги"><span class="material-symbols-outlined">apps</span></a>
+            <ul>
+                <li><a href="#web">Веброзробка</a></li>
+                <li><a href="#design">Дизайн</a></li>
+            </ul>
+        </li>
+        <li><a href="#about" aria-label="Про нас"><span class="material-symbols-outlined">info</span></a></li>
+        <li class="right"><a href="#contact" aria-label="Контакти"><span
+                class="material-symbols-outlined">mail</span></a></li>
+    </ul>
+</nav>
+<aside class="sidenav">
+    <ul>
+        <li class="current"><a href="#home"><span class="material-symbols-outlined">home</span> Головна</a></li>
+        <li><a href="#services"><span class="material-symbols-outlined">folder</span> Послуги ▸</a>
+            <ul>
+                <li><a href="#web">Веброзробка ▸</a>
+                    <ul>
+                        <li><a href="#html">HTML</a></li>
+                        <li><a href="#css">CSS</a></li>
+                    </ul>
+                </li>
+                <li><a href="#design">Дизайн</a></li>
+            </ul>
+        </li>
+        <li><a href="#about"><span class="material-symbols-outlined">info</span> Про нас</a></li>
+    </ul>
+</aside>
+<main class="navcontent"><h2 id="home">Головна</h2>
+    <p>Наведи на піктограми верхнього меню або на «Послуги» ліворуч. Вертикальне меню має три рівні.</p>
+    <nav class="stickynav"><a href="#home">Головна</a><a href="#services">Послуги</a><a href="#about">Про нас</a></nav>
+    <section id="services"><h2>Послуги</h2>
+        <p>Цей розділ дозволяє перевірити поведінку липкого меню під час прокручування.</p></section>
+    <section id="about"><h2>Про нас</h2>
+        <p>Меню зверху має position: fixed, а меню всередині сторінки — position: sticky.</p></section>
+    <section id="contact"><h2>Контакти</h2></section>
+</main>
+</body>
+</html>
